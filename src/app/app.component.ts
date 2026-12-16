@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ElementRef, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { students } from './const/student';
 import { istd } from './model/student';
@@ -18,5 +18,10 @@ export class AppComponent {
   // title = 'basic';
 
   // students: istd[] = students;
+
+  @ViewChild('input')input!:ElementRef<HTMLInputElement>
+  onsubmit(){
+      this.input.nativeElement.value=''
+  }
 
 }

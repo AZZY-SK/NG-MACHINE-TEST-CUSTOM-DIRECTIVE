@@ -5,18 +5,27 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { TableComponent } from './shared/component/table/table.component';
 import { ReactiveformComponent } from './shared/component/reactiveform/reactiveform.component';
-import { ReactiveFormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import {Creditcarddirective} from './custom directive/Creditcad.directive'
+import {StyleDirective}from './custom directive/Style.directive'
+import { AadhaarValidatorDirective } from './custom directive/Aadhaar.directive';
+import { PanValidatorDirective } from './custom directive/Pan.directive';
 
 @NgModule({
   declarations: [
     AppComponent,
     TableComponent,
-    ReactiveformComponent
+    ReactiveformComponent,
+    Creditcarddirective,
+    StyleDirective,
+    AadhaarValidatorDirective,
+    PanValidatorDirective
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    FormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

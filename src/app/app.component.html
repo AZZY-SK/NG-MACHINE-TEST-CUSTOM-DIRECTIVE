@@ -1,3 +1,93 @@
 <!-- <app-table></app-table> -->
- <app-reactiveform></app-reactiveform>
+ <!-- <app-reactiveform></app-reactiveform> -->
 
+<!-- creditcard directive practice -->
+
+<div class="container h-100">
+    <div class="row mt-5">
+        <div class="col-md-6 offset-3">
+            <div class="card border-dark">
+                <div class="card-header bg-info ">
+                    <h3 class="text-center">Credit Card Details</h3>
+                </div>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for="creditcard">
+                            <h4>Card Number:</h4>
+                        </label>
+                        <input #input class="form-control" type="text" name="" id="creditcard" Credit>
+                        <strong class="d-none text-danger mt-2">
+                            Please enter a valid 16-digit card number
+                        </strong>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-sm btn-info w-100" (click)="onsubmit()">submit</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="container mb-5 mt-5">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <div class="card border-dark">
+                <div class="card-header bg-info">
+                    <h3 class="text-center">Aadhaar and PAN Validation</h3>
+                </div>
+                <form #identityForm="ngForm" novalidate>
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="aadhaar">Aadhaar number</label>
+                            <input #aadhaar="ngModel" id="aadhaar" name="aadhaar" type="text" ngModel
+                                class="form-control" appAadhaar required maxlength="14"
+                                placeholder="12 digits">
+                            <small class="text-danger"
+                                *ngIf="aadhaar.invalid && (aadhaar.dirty || aadhaar.touched)">
+                                Enter a valid 12-digit Aadhaar number.
+                            </small>
+                        </div>
+                        <div class="form-group">
+                            <label for="pan">PAN number</label>
+                            <input #pan="ngModel" id="pan" name="pan" type="text" ngModel
+                                class="form-control" appPan required maxlength="10"
+                                placeholder="ABCDE1234F">
+                            <small class="text-danger"
+                                *ngIf="pan.invalid && (pan.dirty || pan.touched)">
+                                Enter a valid 10-character PAN number.
+                            </small>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-sm btn-info w-100" type="button"
+                            [disabled]="identityForm.invalid">
+                            Submit
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+   <div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+               <div class="card">
+                <div class="card-body">
+                       <p class="" styledirective>
+                           Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione dolorum, doloribus et, veniam, asperiores est aspernatur cumque facilis alias impedit distinctio neque? Ad excepturi consequuntur facere saepe rem ea. Similique?
+                       </p>
+                </div>
+               </div>
+        </div>
+    </div>
+   </div>
+
+
+
+
+
+   <p styledirective [hover]="'red'">Lorem ipsum dolor sit.</p>
